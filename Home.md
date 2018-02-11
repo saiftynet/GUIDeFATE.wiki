@@ -7,7 +7,7 @@ But you don't know much about the underlying graphical toolkits. You want to vis
 
 ## Contents
 1. [Concept](Concept)
-2. Design
+2. [Design](Design)
 3. Application
 4. The Window
 5. Static text
