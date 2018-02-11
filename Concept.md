@@ -2,4 +2,4 @@ Before Pixel perfect GUIs attempts were made to represent graphics on a console 
 
 The process, one might imagine, takes a text (e.g. in a string or an external file), parses and recognises features that correspond to the elements of a application's window, and 1) translates it into actual widgets, 2) also converts the coordinates of the widget from a character position into a pixel position, and passes this data to the back end.
 
-The back-end then actually generates the window and component widgets,sized and positioned to match the character representation.   Multiple back ends could then be used to service any variety of toolkits.  
+The back-end then actually generates the window and component widgets,sized and positioned to match the character representation.   Multiple back ends could then be used to service any variety of toolkits.  To begin with we will work on wx widgets, being relatively feature rich and platform unconstrained, but there is no reason why this can not work for HTML, other toolkits or even ncurses.
