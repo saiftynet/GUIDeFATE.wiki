@@ -15,6 +15,6 @@ But you don't know much about the underlying graphical toolkits. You want to vis
 7. Text control
 8. The Menu
 9. Images
-10.Example programs
+10. Example programs
 
 
