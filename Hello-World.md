@@ -1,4 +1,4 @@
-A simple window is identified by easily.  The corners of a window are used by "+", and the borders with "-" and "|".  The design requires a monospace font. The first line determine the width of the window and the number of lines yields the height of the window (generally). A blank line (or end of data) is where the line count stops.
+A simple window is identified by easily.  The corners of a window are used by "+", and the borders with "-" and "|".  The design requires a monospace font. 
 
 ```
 +-------------------+
@@ -7,9 +7,12 @@ A simple window is identified by easily.  The corners of a window are used by "+
 |  Hello World      |
 +-------------------+
 ```
+The first line determine the width of the window and the number of lines yields the height of the window (generally).
 
 The title bar is drawn using the second line...the "T" indicates a title bar and the content that follows becomes the title of the window.
 
 The third line is a separator.
 
 The fourth line and those that follow determine the content.  In this case a static text is written as text (surprise).
+
+ A blank line (or end of data) is where the line count stops.
