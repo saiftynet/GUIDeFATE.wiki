@@ -8,7 +8,7 @@ But you don't know much about the underlying graphical toolkits. You want to vis
 ## Contents
 1. [Concept](Concept)
 2. [Installation](installation)
-3. [Hello World](Hello-World) Winodw and Static text
+3. [Hello World](Hello-World) Window and Static text
 4. Buttons
 5. Text control
 6. The Menu
