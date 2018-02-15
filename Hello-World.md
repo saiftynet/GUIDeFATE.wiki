@@ -19,5 +19,5 @@ A simple window is identified by easily.  The corners of a window are used by "+
 ```
 * The title bar is drawn using the second line...the "T" indicates a title bar and the content that follows becomes the title of the window.
 * The third line is a separator.
-* The fourth line and those that follow determine the content.  In this case a static text is written as text (surprise).
+* The fourth line and those that follow determine the content.  In this case a static text is written as text (surprise). As text is detected it's ID is presented on the console for either direct 
 * A blank line (or end of data) is where the line count stops.
