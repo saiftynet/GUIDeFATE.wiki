@@ -5,6 +5,7 @@ A simple window is identified by easily.  The corners of a window are used by "+
 |T Hello world      |
 +-------------------+
 |  Hello World      |
+|                   |
 +-------------------+
 
 ```
