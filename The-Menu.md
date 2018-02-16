@@ -3,7 +3,7 @@ Much of the concepts of the menus is learnt from Robert Alamaos [tutorial](https
 ## The design.
 The design process is simple.  The GUI defining text string is parsed. The "Menu" keyword at the beginning of a line indicates the start of a menu definition. Each subsequent line (until a blank line) is processed.   Menu tabs are indicated with a single "-", Menu items with "--", Submenus with "---" (implemented soon), Separators with "----".  Additionally menu items may be followed by "check" or  "radio" after a semi colon.
 
-##Example
+## Example
 
 ```
 Menu
