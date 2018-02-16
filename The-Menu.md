@@ -3,7 +3,7 @@ Much of the concepts of the menus is learnt from Robert Alamaos [tutorial](https
 ## The design.
 The design process is simple.  The GUI defining text string is parsed. The "Menu" keyword at the beginning of a line indicates the start of a menu definition. Each subsequent line (until a blank line) is processed.   Menu tabs are indicated with a single "-", Menu items with "--", Submenus with "---" (implemented soon), Separators with "----".  Additionally menu items may be followed by "check" or  "radio" after a semi colon.
 
-Each menu item detected is allocated an id, can be accessed as `$frame->{"menu<id>"}` and calls a function `&menu<id>` when clicked. The user has to define the function in the main perl code. The console can report the respective references and functions called to help the developer.
+Each menu item detected is allocated an id, can be accessed as `$frame->{"menu<id>"}` and calls a function `&menu<id>` when clicked. The user has to define the function in the main perl code. The console can [report](https://github.com/saiftynet/GUIDeFATE/blob/master/test%20v0.0.2.png) the respective references and functions called to help the developer.
 
 ## Example
 
