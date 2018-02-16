@@ -10,7 +10,7 @@ But you don't know much about the underlying graphical toolkits. You want to vis
 2. [Installation](installation)
 3. [Hello World](Hello-World): - Window and Static text
 4. [Buttons and Text Control](Buttons-Text-Controls) 
-5. The Menu
+5. [The Menu](The Menu)
 7. Subpanels
 8. Example programs
 
