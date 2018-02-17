@@ -38,7 +38,6 @@ my $window=<<END;
 |                                                |
 +------------------------------------------------+
 
-
 END
 
 my %rpsls = (rock     => {scissors => 'crush',
