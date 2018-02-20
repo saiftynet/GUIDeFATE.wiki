@@ -1,6 +1,9 @@
 Message boxes can inform, warn or confirm activity.  This is triggered by a `$frame->showDialog($title,$mesage,$response,$icon)` instruction at the script. A typical example is 
 ```
-	if($frame->showDialog("Sure?","This will wipe existing text...proceed?","OKC","!")){
+	if($frame->showDialog("Sure?",
+                              "This will wipe existing text...proceed?",
+                              "OKC",
+                              "!")){
 	   $frame->{TextCtrl1}->SetValue("");
    }
 ```
