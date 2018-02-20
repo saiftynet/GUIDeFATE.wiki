@@ -12,6 +12,7 @@ But you don't know much about the underlying graphical toolkits. You want to vis
 4. [Buttons and Text Control](Buttons-Text-Controls) 
 5. [The Menu](The-Menu)
 7. [Subpanels](Subpanels)
+8. [Message Box](Message-Box)
 8. [Example programs](Example-Programs)
 
 
