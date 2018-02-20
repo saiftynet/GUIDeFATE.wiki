@@ -1,3 +1,4 @@
 Here are some example programs.  These are used to test GUIDeFATE, but may be used to see how GUIDeFATE works for your own creations.  Most importantly, it tells me what is missing from this tool.
 
 1. [Rock Paper Scissors Lizard Spock](Rock-Paper-Scissors-Lizard-Spock)
+2. [A Gui Interface for Gnuplot](GUIGnuplot)
