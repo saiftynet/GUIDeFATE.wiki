@@ -8,7 +8,7 @@ Message boxes can inform, warn or confirm activity.  This is triggered by a `$fr
    }
 ```
 this will sow this dialog box...
-
+![Message box](https://github.com/saiftynet/GUIDeFATE/blob/master/images/messagebox.png)
 The parameters are: -
 
 $title=The title of the message box
