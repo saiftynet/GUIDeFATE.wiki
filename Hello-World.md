@@ -22,8 +22,8 @@ A simple window is identified by easily.  The corners of a window are used by "+
 * The third line is a separator.
 * The fourth line and those that follow determine the content.  In this case a static text is written as text (surprise). As text is detected it's ID is presented on the console for further manipulation if needed with `$frame->{stattext<id>}` e.g.
 ```
-$frame->{stattext21}->SetLabel("The button was clicked!");
-$frame->{stattext21}->SetForegroundColour( Wx::Colour->new(255, 0, 0) );
+$frame->setLabel("The button was clicked!",$id);  # abstracted by GUIDeFAte and there portable across back-ends
+$frame->{stattext21}->SetForegroundColour( Wx::Colour->new(255, 0, 0) );  # back-end specific code
 ```
 
 ![hello world](https://github.com/saiftynet/GUIDeFATE/blob/master/images/helloworld.png)
