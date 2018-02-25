@@ -1,0 +1,1 @@
+![Concept](https://github.com/saiftynet/GUIDeFATE/blob/master/images/Concept.png)
