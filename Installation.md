@@ -19,11 +19,18 @@ Using Tk requires installation of
 
 ## The Files
 **GuideFATE.pm** - 
-1.  Converts the Textual Data extracting parameters required to create the objects, setting up location and sizes of widgets, making up ID numbers, key values to reference the object and any function to be called on interaction.  This can also auto-generate the code required for the functions to interact with the interface created.
+
+1. Converts the Textual Data extracting parameters required to create the objects, setting up location and sizes of widgets, making up ID numbers, key values to reference the object and any function to be called on interaction.
+2. This can also auto-generate the code required for the functions to interact with the interface created.
 
 **GFwx.pm** and **GFwxFrame.pm** needed for Wx backend, **GFtk.pm** needed for Tk backend
-2.  Creates the window and inserts a soon to be created frame object
-3.  Assists development by printing to console any widgets found, their id for the toolkit, the key for the reference as part of the "frame" object exported by GFrame, and function to be called. 
-4.  Creates a frame object to be inserted into the window and exported to the calling application code.
-5.  Assembles the frame contents from a list of widgets parameters inserted into object by GUIDeFATE::convert
-6.  Abstracts out many of the functions to manipulate or query the interface so that the same commands work independent of back end used
+
+1. Creates the window and inserts a soon to be created frame object
+2. Assists development by printing to console any widgets found, their id for the toolkit, the key for the reference as part of the "frame" object exported by GFrame, and function to be called. 
+3. Creates a frame object to be inserted into the window and exported to the calling application code.
+4. Assembles the frame contents from a list of widgets parameters inserted into object by GUIDeFATE::convert
+5. Abstracts out many of the functions to manipulate or query the interface so that the same commands work independent of back end used
+
+##The test Environment
+
+This is a compressed archive of a folder containing the perl modules in a lib folder and test scripts in a scripts folder.  Executing  **Executioner.pl** will bring up a menu that all ws the user to select the backend and test  different demo applications.
