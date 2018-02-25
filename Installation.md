@@ -1,5 +1,5 @@
-# Awaiting CPAN entry
-This system is not yet of a standard suitable for CPAN Entry.  Once it is, you will be able to install from there, until then the GUIDeFATE modules are to be manually inserted.
+## CPAN entry
+The system is now on CPAN.  I would recommend that you try out the test environment (see below) first before committing to install.
 
 ## Requirements
 Using Wx (The current focus) requires installation of
@@ -31,6 +31,6 @@ Using Tk requires installation of
 4. Assembles the frame contents from a list of widgets parameters inserted into object by GUIDeFATE::convert
 5. Abstracts out many of the functions to manipulate or query the interface so that the same commands work independent of back end used
 
-##The test Environment
+## The Test Environment
 
-This is a compressed archive of a folder containing the perl modules in a lib folder and test scripts in a scripts folder.  Executing  **Executioner.pl** will bring up a menu that all ws the user to select the backend and test  different demo applications.
+This is a compressed archive of a folder containing the Perl modules in a lib folder and test scripts in a scripts folder.  Executing  **Executioner.pl** will bring up a menu that allows the user to select the back-end and test  different demo applications.  This will use the library included in the archive over any installed versions of GUIDeFATE. (GUIDeFATE does not need to be installed, but other modules do (e.g. Tk, Wx, etc)
