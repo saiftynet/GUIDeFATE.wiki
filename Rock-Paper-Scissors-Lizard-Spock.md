@@ -1,4 +1,4 @@
-This is a simple application to test GUIDeFATE in real-life use and has helped identify many things I need to do yet.  The files including the modules and images are all in this   [Zip File](https://github.com/saiftynet/GUIDeFATE/blob/master/Examples/RPSLS.zip) .  Dependencies are Wx and Wx::Perl::Imagick
+This is a simple application to test GUIDeFATE in real-life use and has helped identify many things I need to do yet.  The files including the modules and images are all in this the test environments archives.  Dependencies are Wx and Wx::Perl::Imagick for Wx and Tk, Image::Magick and MIME::Base64 for Tk
 
 ## Screenshot
 ![RPSLS Screenshot](https://github.com/saiftynet/GUIDeFATE/blob/master/images/rpsls.png?raw=true)
