@@ -2,6 +2,8 @@ One of the first test interfaces not with associated code to work like a simple 
 
 ## Screenshot
 
+![Calculator](https://github.com/saiftynet/GUIDeFATE/blob/master/calculator%20screenshot.png)
+
 ## Code
 
 ```
