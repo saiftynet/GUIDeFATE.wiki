@@ -1,4 +1,4 @@
-Dialog boxes allow more intercation with the usrer, rather than simply yes or no.  
+Dialog boxes allow more interaction with the user, rather than simply yes or no.  
 ## File Selector
 
 ## Input Data
