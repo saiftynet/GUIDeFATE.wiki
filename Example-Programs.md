@@ -3,3 +3,4 @@ Here are some example programs.  These are used to test GUIDeFATE, but may be us
 1. [Rock Paper Scissors Lizard Spock](Rock-Paper-Scissors-Lizard-Spock)
 2. [A Gui Interface for Gnuplot](GUIGnuplot)
 3. [A Simple Calculator](Calculator)
+4. [The Executioner](Executioner)
