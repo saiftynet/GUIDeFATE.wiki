@@ -1,4 +1,4 @@
-This is an example for a minimalist Gnuplot GUI Interface. gnuplot needs to be installed.  It integrates a minimalist text editor pane and an output pane where the results are displayed.  Scripts can be found at [Gnuplot's sourceforge pages](http://gnuplot.sourceforge.net/demo_5.0/).
+This is an example for a minimalist Gnuplot GUI Interface. gnuplot needs to be installed.  It integrates a minimalist text editor pane and an output pane where the results are displayed.  Scripts can be found at [Gnuplot's sourceforge pages](http://gnuplot.sourceforge.net/demo_5.0/).  This scripts contains two gnuplot scripts from the examples provided there.
 
 ## Screenshot
 ![GUIGnuplot Screenshot](https://github.com/saiftynet/GUIDeFATE/blob/master/images/GUIGnuplot.png)
