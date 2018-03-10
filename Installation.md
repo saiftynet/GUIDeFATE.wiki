@@ -2,7 +2,7 @@
 The system is now on CPAN.  I would recommend that you try out the test environment (see below) first before committing to install.
 
 ## Requirements
-Using Wx (The current focus) requires installation of
+Using Wx requires installation of
 1. Wx Perl Modules 
 `sudo cpanm Wx`
 2. [Wx::Perl::Imagick](https://metacpan.org/release/Wx-Perl-Imagick)
@@ -15,6 +15,17 @@ Using Tk requires installation of
 2. Image::Magick
 `sudo cpanm Image::Magick`
 3. MIME::Base64
+
+Using Gtk requires
+1. Glib
+2. Gtk3
+
+In my case also required
+```
+sudo apt-get install libgirepository1.0-dev libgirepository1.0
+sudo cpanm Glib-Object-Introspection --force
+```
+Running GUIDeFATE using Gtk results in an Introspection warning, but seems to work nevertheless.  
 
 
 ## The Files
