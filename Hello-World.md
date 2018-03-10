@@ -31,3 +31,24 @@ $frame->{stattext21}->SetForegroundColour( Wx::Colour->new(255, 0, 0) );
 
 ![hello world](https://github.com/saiftynet/GUIDeFATE/blob/master/images/helloworld.png)
 * A blank line (or end of data) is where the line count stops.
+
+## Converting the text into a GUI
+
+This is used like most perl modules.  The "new" function in GUIDeFATE takes the string that is made, and converts it into an interface.  It takes in addition two other two additional optional parameters.  It is then run by calling MainLoop.
+````
+
+use GUIDeFATE;
+my $gui=GUIDeFATE->new($window,$backend,$assist);
+my $frame=$gui->getFrame;
+$gui->MainLoop;
+
+```
+
+The $backend can be "wx", "tk" or "gtk"
+
+The $assist can be
+
+"v" for verbose....lists the widget references as it finds them with their functions
+"q" for quiet (Default)
+"a" for autogenerate. Creates "autogen.txt" file that contains the skeleton for the functions that may be needed for your application with hints as to which widgets are referenced to make coding easier.
+There is an Executioner app that allows you run the test programs with different backends in the scripts folder. ( Description )
