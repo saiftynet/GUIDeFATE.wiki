@@ -35,13 +35,12 @@ $frame->{stattext21}->SetForegroundColour( Wx::Colour->new(255, 0, 0) );
 ## Converting the text into a GUI
 
 This is used like most perl modules.  The "new" function in GUIDeFATE takes the string that is made, and converts it into an interface.  It takes in addition two other two additional optional parameters.  It is then run by calling MainLoop.
-````
 
+```
 use GUIDeFATE;
 my $gui=GUIDeFATE->new($window,$backend,$assist);
 my $frame=$gui->getFrame;
 $gui->MainLoop;
-
 ```
 
 The $backend can be "wx", "tk" or "gtk"
