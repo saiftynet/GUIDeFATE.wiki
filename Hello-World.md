@@ -51,4 +51,4 @@ The $assist can be
 "v" for verbose....lists the widget references as it finds them with their functions
 "q" for quiet (Default)
 "a" for autogenerate. Creates "autogen.txt" file that contains the skeleton for the functions that may be needed for your application with hints as to which widgets are referenced to make coding easier.
-There is an Executioner app that allows you run the test programs with different backends in the scripts folder. ( Description )
+There is an Executioner app that allows you run the test programs with different backends in the scripts folder. 
