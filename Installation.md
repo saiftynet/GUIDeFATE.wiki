@@ -1,13 +1,17 @@
 ## CPAN entry
 The system is now on CPAN.  I would recommend that you try out the test environment (see below) first before committing to install.
 
-## Requirements
+# Requirements
+
+## Wx
 Using Wx requires installation of
 1. Wx Perl Modules 
 `sudo cpanm Wx`
 2. [Wx::Perl::Imagick](https://metacpan.org/release/Wx-Perl-Imagick)
 This is Jouke's Drop in replacement for Wx::Image (I couldn't get WxImage to work...some help would be useful).
 In my setup, this module fails with an error.  This appears to be because the path in the MakeFile.PL uses backslashes (as in Windows) rather than forward slashes. Linux users may download the [tarball](https://cpan.metacpan.org/authors/id/J/JO/JOUKE/Wx-Perl-Imagick-0.02.tar.gz) and extract the files and edit the MakeFile.PL to use forward-slashes rather than back-slashes.  Would be nice if this could be installed directly using cpanm on Linux.
+
+## Tk 
 
 Using Tk requires installation of
 1. Tk and Tk::JPEG Perl Modules 
@@ -16,6 +20,7 @@ Using Tk requires installation of
 `sudo cpanm Image::Magick`
 3. MIME::Base64
 
+## Gtk
 Using Gtk requires
 1. Glib
 2. Gtk3
@@ -27,6 +32,18 @@ sudo cpanm Glib-Object-Introspection --force
 ```
 Running GUIDeFATE using Gtk results in an Introspection warning, but seems to work nevertheless.  
 
+## Qt
+Installing PerlQt4 took me up a fair number of backends and alleyways...eventually this worked
+
+```
+git clone git://anongit.kde.org/smokegen
+git clone git://anongit.kde.org/smokeqt
+git clone git://anongit.kde.org/perlqt
+cd smokegen mkdir build; cd build; cmake ..; make ;make install ;cd ../..
+cd smokeqt mkdir build; cd build; cmake ..; make ;make install ;cd ../..
+cd perlqt mkdir build; cd build; cmake .. ;make ;make install ```
+```
+
 
 ## The Files
 **GuideFATE.pm** - 
@@ -34,7 +51,7 @@ Running GUIDeFATE using Gtk results in an Introspection warning, but seems to wo
 1. Converts the Textual Data extracting parameters required to create the objects, setting up location and sizes of widgets, making up ID numbers, key values to reference the object and any function to be called on interaction.
 2. This can also auto-generate the code required for the functions to interact with the interface created.
 
-**GFwx.pm** and **GFwxFrame.pm** needed for Wx backend, **GFtk.pm** needed for Tk backend
+**GFwx.pm** and **GFwxFrame.pm** needed for Wx backend, **GFtk.pm** needed for Tk backend, **GFgtk** for Gtk backend
 
 1. Creates the window and inserts a soon to be created frame object
 2. Assists development by printing to console any widgets found, their id for the toolkit, the key for the reference as part of the "frame" object exported by GFrame, and function to be called. 
