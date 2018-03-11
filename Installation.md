@@ -33,7 +33,7 @@ sudo cpanm Glib-Object-Introspection --force
 Running GUIDeFATE using Gtk results in an Introspection warning, but seems to work nevertheless.  
 
 ## Qt
-Installing PerlQt4 took me up a fair number of backends and alleyways...eventually this worked
+Installing PerlQt4 took me up a fair number of backends and alleyways...eventually this worked.  instructions and files from the [Googel Code Archive](https://code.google.com/archive/p/perlqt4/downloads)...this below may the easiest way to install it...I took a more convoluted manual way.
 
 ```
 git clone git://anongit.kde.org/smokegen
