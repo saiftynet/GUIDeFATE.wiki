@@ -33,7 +33,7 @@ sudo cpanm Glib-Object-Introspection --force
 Running GUIDeFATE using Gtk results in an Introspection warning, but seems to work nevertheless.  
 
 ## Qt
-Installing PerlQt4 took me up a fair number of backends and alleyways...eventually this worked.  instructions and files from the [Googel Code Archive](https://code.google.com/archive/p/perlqt4/downloads)...this below may the easiest way to install it...I took a more convoluted manual way.
+Installing PerlQt4 took me up a fair number of backends and alleyways...eventually this worked.  instructions and files from the [Google Code Archive](https://code.google.com/archive/p/perlqt4/downloads)...this below may the easiest way to install it...I took a more convoluted manual way.
 
 ```
 git clone git://anongit.kde.org/smokegen
@@ -44,6 +44,32 @@ cd smokeqt mkdir build; cd build; cmake ..; make ;make install ;cd ../..
 cd perlqt mkdir build; cd build; cmake .. ;make ;make install ```
 ```
 
+[daxim](https://www.reddit.com/u/daxim) also has suggested the following:-
+
+
+On 17.10/"artful":
+
+install libsmokeqt4-dev libqt4-dev and possibly a few others, 
+
+On openSUSE Tumbleweed:
+
+install libsmokeqt-devel from repository KDE:Distro:Factory
+Current bindings (ideally this git repo should be bundled and published to CPAN, updating distro Qt4/main namespace QtCore4):
+
+```
+git clone git://anongit.kde.org/perlqt.git
+cd perlqt
+perl Makefile.PL && make && make install
+```
+
+To test:
+```
+cd qtgui/examples/designer/calculatorform
+puic4 calculatorform.ui -o Ui_CalculatorForm.pm
+perl -Mblib -I. ./calculatorform.pl
+```
+
+It is a mistake to install distros PerlQt or Qt from CPAN, they are for versions of Qt that are many years out of date.
 
 ## The Files
 **GuideFATE.pm** - 
