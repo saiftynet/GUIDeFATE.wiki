@@ -38,7 +38,7 @@ my $acc="";
 my $rtc;
 
 my $gui=GUIDeFATE->new($window,$backend);
-my $frame=$gui->getFrame();
+my $frame=$gui->getFrame()||$gui;
 $gui->MainLoop();
 
 sub textctrl0 #called using Text Control with default text '                    '
