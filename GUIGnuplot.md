@@ -53,7 +53,7 @@ END
 
 my $backend=$ARGV[0];
 my $gui=GUIDeFATE->new($window,$backend);
-my $frame=$gui->getFrame;
+my $frame=$gui->getFrame||$gui;
 $gui->MainLoop;
 
 sub menu6{
