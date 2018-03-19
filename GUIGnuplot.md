@@ -6,7 +6,7 @@ This is an example for a minimalist Gnuplot GUI Interface. gnuplot needs to be i
 ## Code
 ```
 #!/usr/bin/env perl 
-#A test script that crtaes a minimalist gui gnuplot
+#A test script that creates a minimalist GUI gnuplot application
 #use GUIDeFATE 
 
 use strict;
