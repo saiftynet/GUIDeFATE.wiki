@@ -71,13 +71,16 @@ perl -Mblib -I. ./calculatorform.pl
 
 It is a mistake to install distros PerlQt or Qt from CPAN, they are for versions of Qt that are many years out of date.
 
+## Win32
+requires Win32::GUI and Image::Magick.  Had difficulty getting Win32::GUI::DIBitmap working, so used Image::Magick as a image resize and convert tool.  I got things to finally work using Strawberry Perl and their own version of Image::Magick rather than the downloaded version from the ImageMagick website
+
 ## The Files
 **GuideFATE.pm** - 
 
 1. Converts the Textual Data extracting parameters required to create the objects, setting up location and sizes of widgets, making up ID numbers, key values to reference the object and any function to be called on interaction.
 2. This can also auto-generate the code required for the functions to interact with the interface created.
 
-**GFwx.pm** and **GFwxFrame.pm** needed for Wx backend, **GFtk.pm** needed for Tk backend, **GFgtk** for Gtk backend, **GFqt.pm** needed for the Qt backend.
+**GFwx.pm** and **GFwxFrame.pm** needed for Wx backend, **GFtk.pm** needed for Tk backend, **GFgtk** for Gtk backend, **GFqt.pm** needed for the Qt back-end and **GFwin32.pm** for the Win32 backend
 
 1. Creates the window and inserts a soon to be created frame object
 2. Assists development by printing to console any widgets found, their id for the toolkit, the key for the reference as part of the "frame" object exported by GFrame, and function to be called. 
