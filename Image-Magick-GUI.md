@@ -5,7 +5,12 @@ We harvest a table of functions from a [helpful website](https://www.imagemagick
 
 ## Screenshot
 Testing Oilpaint and Swirl functions on a picture of a chameleon.
-![Image::Magick GUI](https://github.com/saiftynet/GUIDeFATE/blob/master/images/ImageMagickGUI.png) 
+![Image::Magick GUI](https://github.com/saiftynet/GUIDeFATE/blob/master/images/ImageMagickGUI.png)
+
+## Code
+This is in two files
+1.  [The application](  ) contains the main GUIDeFATE interface and the various functions that load, save display and execute the scripts as well as load and save images.  It also genrates the functions and menu items from the resource file which is formatted as a hash.
+2.  [The resource ] ( )  A data file formatted as a hash content to be loaded by the application
 
 
 
