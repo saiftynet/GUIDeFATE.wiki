@@ -75,7 +75,7 @@ It is a mistake to install distros PerlQt or Qt from CPAN, they are for versions
 requires Win32::GUI and Image::Magick.  Had difficulty getting Win32::GUI::DIBitmap working, so used Image::Magick as a image resize and convert tool.  I got things to finally work using Strawberry Perl and their own version of Image::Magick rather than the downloaded version from the ImageMagick website
 
 ## The Files
-**GuideFATE.pm** - 
+**GUIDeFATE.pm** - 
 
 1. Converts the Textual Data extracting parameters required to create the objects, setting up location and sizes of widgets, making up ID numbers, key values to reference the object and any function to be called on interaction.
 2. This can also auto-generate the code required for the functions to interact with the interface created.
