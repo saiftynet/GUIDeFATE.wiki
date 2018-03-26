@@ -9,8 +9,8 @@ Testing Oilpaint and Swirl functions on a picture of a chameleon.
 
 ## Code
 This is in two files
-1.  [The application](  ) contains the main GUIDeFATE interface and the various functions that load, save display and execute the scripts as well as load and save images.  It also genrates the functions and menu items from the resource file which is formatted as a hash.
-2.  [The resource ] ( )  A data file formatted as a hash content to be loaded by the application
+1.  [The application](https://github.com/saiftynet/GUIDeFATE/blob/master/Examples/ImageMagickGUI.pl) contains the main GUIDeFATE interface and the various functions that load, save display and execute the scripts as well as load and save images.  It also genrates the functions and menu items from the resource file which is formatted as a hash.
+2.  [The resource ](https://github.com/saiftynet/GUIDeFATE/blob/master/Examples/IMCommands.hsh)  A data file formatted as a hash content to be loaded by the application
 
 
 
