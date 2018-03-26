@@ -5,7 +5,7 @@ We harvest a table of functions from a [helpful website](https://www.imagemagick
 
 ## Screenshot
 Testing Oilpaint and Swirl functions on a picture of a chameleon.
- 
+![Image::Magick GUI](https://github.com/saiftynet/GUIDeFATE/blob/master/images/ImageMagickGUI.png) 
 
 
 
