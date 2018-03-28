@@ -76,7 +76,11 @@ requires Win32::GUI and Image::Magick.  Had difficulty getting Win32::GUI::DIBit
 
 > Note, reading from or writing to a Perl filehandle may fail under Windows due to different versions of the C-runtime libraries between ImageMagick and the ActiveState Perl distributions or if one of the DLL's is linked with the /MT option. See Potential Errors Passing CRT Objects Across DLL Boundaries for an explanation.
 
-So the solution for ActiveState users may be to use Image:: Magick compiled with Visual C++.  I have not tried to do this, but if anybody has got this working, i would greatly appreciate advice on how to do this. 
+So the solution for ActiveState users may be to use Image:: Magick compiled with Visual C++.  I have not tried to do this, but if anybody has got this working, i would greatly appreciate advice on how to do this. For Strawberry Perl
+
+1. install Strawberry Perl
+2. From a console install Image::Magick using `ppm install Image::Magick `
+3. From a console install Win32::GUI using `cpan install Win32::GUI`
 
 ## The Files
 **GUIDeFATE.pm** - 
