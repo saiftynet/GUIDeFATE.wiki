@@ -72,7 +72,10 @@ perl -Mblib -I. ./calculatorform.pl
 It is a mistake to install distros PerlQt or Qt from CPAN, they are for versions of Qt that are many years out of date.
 
 ## Win32
-requires Win32::GUI and Image::Magick.  Had difficulty getting Win32::GUI::DIBitmap working, so used Image::Magick as a image resize and convert tool.  I got things to finally work using Strawberry Perl and their own version of Image::Magick rather than the downloaded version from the ImageMagick website
+requires Win32::GUI and Image::Magick.  Had difficulty getting Win32::GUI::DIBitmap working, so used Image::Magick as a image resize and convert tool.  I got things to finally work using Strawberry Perl and their own version of Image::Magick rather than the downloaded version from the ImageMagick website.  Note ActiveState with PerlMagick appears to fail...According to the Image::Magick website this may be due the fact that ActiveState Perl and ImageMagick using different compilers.  From the IM website:-
+
+> Note, reading from or writing to a Perl filehandle may fail under Windows due to different versions of the C-runtime libraries between ImageMagick and the ActiveState Perl distributions or if one of the DLL's is linked with the /MT option. See Potential Errors Passing CRT Objects Across DLL Boundaries for an explanation.
+
 
 ## The Files
 **GUIDeFATE.pm** - 
