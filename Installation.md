@@ -81,6 +81,9 @@ So the solution may be to use Imager.  The current version does this.
 2. From a console install Imager using `ppm install Imager `
 3. From a console install Win32::GUI using `cpan install Win32::GUI`
 
+## HTML
+This is the easiest without dependencies.  It creates and executes a .html file with a similar name to the calling perl script. (e.g if called from calculator.pl a file calculator.pl.html file will be created and opened in a browser window).  Additionally a JavaScript file will be also linked, e.g. in the above case a file called calculator.pl.js if one exists...this is the location of any interactivity for the user to program in Javascript.  
+
 ## The Files
 **GUIDeFATE.pm** - 
 
