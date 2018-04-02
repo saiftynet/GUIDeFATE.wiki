@@ -72,14 +72,13 @@ perl -Mblib -I. ./calculatorform.pl
 It is a mistake to install distros PerlQt or Qt from CPAN, they are for versions of Qt that are many years out of date.
 
 ## Win32
-requires Win32::GUI and Image::Magick.  Had difficulty getting Win32::GUI::DIBitmap working, so used Image::Magick as a image resize and convert tool.  I got things to finally work using Strawberry Perl and their own version of Image::Magick rather than the downloaded version from the ImageMagick website.  Note ActiveState with PerlMagick appears to fail...According to the Image::Magick website this may be due the fact that ActiveState Perl and ImageMagick using different compilers.  From the IM website:-
+requires Win32::GUI and Imager.  Previous versions used to use Image::Magick.  Had difficulty getting Win32::GUI::DIBitmap working, so used Image::Magick as a image resize and convert tool.  I got things to finally work using Strawberry Perl and their own version of Image::Magick rather than the downloaded version from the ImageMagick website.  Note ActiveState with PerlMagick appears to fail...According to the Image::Magick website this may be due the fact that ActiveState Perl and ImageMagick using different compilers.  From the IM website:-
 
 > Note, reading from or writing to a Perl filehandle may fail under Windows due to different versions of the C-runtime libraries between ImageMagick and the ActiveState Perl distributions or if one of the DLL's is linked with the /MT option. See Potential Errors Passing CRT Objects Across DLL Boundaries for an explanation.
 
-So the solution for ActiveState users may be to use Image:: Magick compiled with Visual C++.  I have not tried to do this, but if anybody has got this working, i would greatly appreciate advice on how to do this. For Strawberry Perl
-
-1. install Strawberry Perl
-2. From a console install Image::Magick using `ppm install Image::Magick `
+So the solution may be to use Imager.  The current version does this.
+1. install Strawberry Perl or ActiveState Perl 
+2. From a console install Imager using `ppm install Imager `
 3. From a console install Win32::GUI using `cpan install Win32::GUI`
 
 ## The Files
@@ -88,7 +87,7 @@ So the solution for ActiveState users may be to use Image:: Magick compiled with
 1. Converts the Textual Data extracting parameters required to create the objects, setting up location and sizes of widgets, making up ID numbers, key values to reference the object and any function to be called on interaction.
 2. This can also auto-generate the code required for the functions to interact with the interface created.
 
-**GFwx.pm** and **GFwxFrame.pm** needed for Wx backend, **GFtk.pm** needed for Tk backend, **GFgtk** for Gtk backend, **GFqt.pm** needed for the Qt back-end and **GFwin32.pm** for the Win32 backend
+**GFwx.pm** and **GFwxFrame.pm** needed for Wx backend, **GFtk.pm** needed for Tk backend, **GFgtk** for Gtk backend, **GFqt.pm** needed for the Qt back-end and **GFwin32.pm** for the Win32 backend and **GFhtml.pm** for the HTML backend.
 
 1. Creates the window and inserts a soon to be created frame object
 2. Assists development by printing to console any widgets found, their id for the toolkit, the key for the reference as part of the "frame" object exported by GFrame, and function to be called. 
