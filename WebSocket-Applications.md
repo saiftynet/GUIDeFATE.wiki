@@ -54,8 +54,6 @@ Interactions with the interface are passed as a message to the server as in the 
 The following code demonstrates Dialog/Message Boxes and File Handling as these are the only components that a quite different from the Desktop Applications.  Clicking any dialog box button merely announces that the button was clicked in the Textarea.  Selecting a file for upload allows the user to send files to the server which are then stored in a folder in the application directory in a folder called dataFiles (created if not already present).  Downloading a file is possible and the client is instructed to generate a link to the file, for the user to save.
 
 ```
-
-
 sub btn4{
 	# the following lines add actions to each potential response to
 	#the Dialog.  Allowed responses Ok, Cancel, Yes, No and is
@@ -96,4 +94,4 @@ sub btn6{
 	$frame->showFileSelectorDialog("Test File Downloader",0,"trump.jng");
 }
 ```
-
+![WebSocket Example](https://github.com/saiftynet/GUIDeFATE/raw/master/images/Websocket%20File%20upload.png)
