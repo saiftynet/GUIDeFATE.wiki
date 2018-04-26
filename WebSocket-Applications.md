@@ -49,7 +49,7 @@ Optionally the host and port is also passed.  If no host is specified, then loca
 
 Interactions with the interface are passed as a message to the server as in the desktop applications and call the relevant subroutines.  So a button with ID _btn4_ sends a message to the server where the function _btn4_ is called etc.  The server can also set specific elements (the image and text elements on the interface) in exactly the same way as the desktop interface. Similarly functions  getValue(), setValue(), appendValue(), setLabel() and setImage(), pass a message to the client which is interpreted and the relevant action or response triggered.
 
-##Example
+## Example
 
 The following code demonstrates Dialog/Message Boxes and File Handling as these are the only components that a quite different from the Desktop Applications.  Clicking any dialog box button merely announces that the button was clicked in the Textarea.  Selecting a file for upload allows the user to send files to the server which are then stored in a folder in the application directory in a folder called dataFiles (created if not already present).  Downloading a file is possible and the client is instructed to generate a link to the file, for the user to save.
 
