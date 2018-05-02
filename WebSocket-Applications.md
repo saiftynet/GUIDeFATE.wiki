@@ -18,8 +18,6 @@ use warnings;
 use lib "../lib/";  # or wherever GFweb and GUIDeFATE >0.09
 use GUIDeFATE;
 
-use File::Copy qw(copy);
-
 my $window=<<END;
 +-------------------------------------------------------------+
 |T  Test Dialogs For Web                                      |
@@ -45,7 +43,12 @@ This generates a window with a textarea (Text control box),  an Image panel, and
 
 GUIDeFATE triggers interface generator using the interface information in $window, "web" option informs thet interface is a Websocket interface, "q" means quiet, i.e. no messages to be passed (other options are "a" to assist the generation of interface code, "v" to generate verbose messages and "d" to make the client open a separate window containing the messages passed for debugging purposes.)
 
-Optionally the host and port is also passed.  If no host is specified, then local host is used, if no port is specified the 8085 is used.
+Optionally the host and port is also passed.  If no host is specified, then local host is used, if no port is specified the 8085 is tried. If port not available, the port number is incremented to find a free port to start listening on, automatically gets the next available port if port not available.
+
+The client restarts the Websocket when window regains focus in case webSocket connect was lost
+This allows multiple web applications to be run each with its own listener.
+But can not yet run multiple clients on one listening server..so can not yet do a chat application
+
 
 Interactions with the interface are passed as a message to the server as in the desktop applications and call the relevant subroutines.  So a button with ID _btn4_ sends a message to the server where the function _btn4_ is called etc.  The server can also set specific elements (the image and text elements on the interface) in exactly the same way as the desktop interface. Similarly functions  getValue(), setValue(), appendValue(), setLabel() and setImage(), pass a message to the client which is interpreted and the relevant action or response triggered.
 
