@@ -5,3 +5,4 @@ Here are some example programs.  These are used to test GUIDeFATE, but may be us
 3. [A Simple Calculator](Calculator)
 4. [The Executioner](Executioner)
 5. [Image Magiick GUI](Image-Magick-GUI)
+6. [Plants List App](Plants-List-App)
