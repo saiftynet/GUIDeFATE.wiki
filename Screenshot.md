@@ -34,5 +34,7 @@ Now I know there is a module called Clipboard.  I presume this uses xclip, itsel
 ```
 
 ### Code
+The code is available in the Examples folder [here](https://github.com/saiftynet/GUIDeFATE/blob/master/Examples/screenshot.pl)
 
-the code is available in the Examples folder [here](https://github.com/saiftynet/GUIDeFATE/blob/master/Examples/screenshot.pl)
+### Screenshot
+![Screenshot application in action](https://github.com/saiftynet/GUIDeFATE/blob/master/images/screenshot%20of%20screenshot%20in%20action.png)
