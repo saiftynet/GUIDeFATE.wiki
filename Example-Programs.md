@@ -6,3 +6,4 @@ Here are some example programs.  These are used to test GUIDeFATE, but may be us
 4. [The Executioner](Executioner)
 5. [Image Magiick GUI](Image-Magick-GUI)
 6. [Plants List App](Plants-List-App)
+7. [Screenshot Application](Screenshot)
