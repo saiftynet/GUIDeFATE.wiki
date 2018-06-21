@@ -62,6 +62,7 @@ my $gui=GUIDeFATE->new($window,$backend);
 my $frame=$gui->getFrame;
 $gui->MainLoop;
 
+
 #Subroutines called by clicking buttons
 #function names are btn<id>
 sub btn6 {  getResults("rock") ;   }
@@ -76,17 +77,16 @@ sub getResults{
 	my $computer=(keys %rpsls)[rand 5];
 	
 	# setImage takes the Filename, id number of subpanel
-	$frame->setImage($rpsls{$computer}{file},12); 
+	$frame->setImage("Image12",$rpsls{$computer}{file}); 
 
 	if ($rpsls{$player}{$computer}) {
-       $frame->setLabel("You $rpsls{$player}{$computer} me!",16);
+       $frame->setLabel("stattext16","You $rpsls{$player}{$computer} me!");
     }
     elsif ($player eq $computer) {
-       $frame->setLabel("Draw",16);
+       $frame->setLabel("stattext16","Draw");
     }
     else {
-       $frame->setLabel("I $rpsls{$computer}{$player} you!",16);
+       $frame->setLabel("stattext16","I $rpsls{$computer}{$player} you!");
     }
 }
-
 ```
