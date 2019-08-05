@@ -35,7 +35,12 @@ Running GUIDeFATE using Gtk results in an Introspection warning, but seems to wo
 ## Qt
 Installing PerlQt4 took me up a fair number of backends and alleyways...eventually this worked.  instructions and files from the [Google Code Archive](https://code.google.com/archive/p/perlqt4/downloads)...this below may the easiest way to install it...I took a more convoluted manual way.
 
+411544
+
 ```
+sudo apt-get install qt4-qmake
+sudo apt-get install libqt4-dev
+
 git clone git://anongit.kde.org/smokegen
 git clone git://anongit.kde.org/smokeqt
 git clone git://anongit.kde.org/perlqt
