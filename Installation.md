@@ -20,7 +20,7 @@ Using Tk requires installation of
 `sudo cpanm Image::Magick`
 3. MIME::Base64
 
-## Gtk
+## Gtk3
 Using Gtk requires
 1. Glib
 2. Gtk3
@@ -31,6 +31,22 @@ sudo apt-get install libgirepository1.0-dev libgirepository1.0
 sudo cpanm Glib-Object-Introspection --force
 ```
 Running GUIDeFATE using Gtk results in an Introspection warning, but seems to work nevertheless.  
+
+## Gtk2
+This target was suggested by Perl Monk [chanio](https://github.com/chanio)
+Using Gtk2 requires
+1. Glib
+2. Gtk2
+
+In my case also required
+```
+sudo apt-get install gtk2.0
+sudo cpanm Gtk2
+```
+I had already installed GTK 3.0 and many overlapping dependencies
+The warning message that I had had with Gtk3 above does not appear with Gtk2
+
+
 
 ## Qt
 Installing PerlQt4 took me up a fair number of backends and alleyways...eventually this worked.  instructions and files from the [Google Code Archive](https://code.google.com/archive/p/perlqt4/downloads)...this below may the easiest way to install it...I took a more convoluted manual way.
