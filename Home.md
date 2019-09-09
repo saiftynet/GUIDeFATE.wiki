@@ -16,5 +16,6 @@ But you don't know much about the underlying graphical toolkits. You want to vis
 9. [Dialog Boxes](Dialog-Boxes)
 10. [Example programs](Example-Programs)
 11. [WebSocket Applications](WebSocket-Applications)
+12. [Timers](Timers)
 
 
