@@ -7,5 +7,6 @@
 ### [Subpanels](Subpanels)
 ### [Message Box](Message-Box)
 ### [Dialog Boxes](Dialog-Boxes)
+### [Timers](Timers)
 ### [Example programs](Example-Programs)
 ### [WebSocket Applications](WebSocket-Applications)
