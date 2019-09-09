@@ -7,3 +7,4 @@ Here are some example programs.  These are used to test GUIDeFATE, but may be us
 5. [Image Magiick GUI](Image-Magick-GUI)
 6. [Plants List App](Plants-List-App)
 7. [Screenshot Application](Screenshot)
+8. [Animation using Timer](Bounce)
