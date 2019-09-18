@@ -6,3 +6,7 @@ The key word 'timer' identifies the line to the parser.  This is followed by the
 
 Please note that some back ends may have a potential for memory leaks.  Currently only the GTK version has no apparent issues with the early tests, but this may be to do more with the backends themselves rather than GUIDeFATE modules. So for now, it is not recommended to use the timer with any backend other than Gtk.
 
+Memory Leak demonstration with Wx
+![Memoryleak.gif](https://github.com/saiftynet/GUIDeFATE/blob/master/images/memory%20leak.gif)
+
+
