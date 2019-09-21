@@ -1,4 +1,4 @@
-## Calculator
+# Calculator
 [Code]( )
 
 ## Rock Paper Scissors Lizard Spock
