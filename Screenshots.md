@@ -1,23 +1,23 @@
-# Calculator
+#### Calculator
 [Code]( )
 
-## Rock Paper Scissors Lizard Spock
+#### Rock Paper Scissors Lizard Spock
 [Code]( )
 
-## ImageMagick GUI
+#### ImageMagick GUI
 [Code]( )
 
-## Gnuplot GUI
+#### Gnuplot GUI
 [Code]( )
 
-## Timers
+#### Timers
 [Code]( )
 
-## Plants List
+#### Plants List
 [Code]( )
 
-## SIMPLELogo
+#### SIMPLELogo
 [Code]( )
 
-## Collision
+#### Collision
 [Code]( )
