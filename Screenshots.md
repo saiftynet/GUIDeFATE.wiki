@@ -1,25 +1,25 @@
 #### Calculator
-[Code]( )
+[Code](https://github.com/saiftynet/GUIDeFATE/blob/master/src/scripts/calculator.pl)
 
 ![Calculator](https://github.com/saiftynet/GUIDeFATE/blob/master/calculator%20screenshot.png)
 #### Rock Paper Scissors Lizard Spock
-[Code]( )
+[Code](https://github.com/saiftynet/GUIDeFATE/blob/master/src/scripts/rpsls.pl)
 
 ![RPSLS](https://github.com/saiftynet/GUIDeFATE/blob/master/images/rpsls.png)
 #### ImageMagick GUI
-[Code]( )
+[Code](https://github.com/saiftynet/GUIDeFATE/blob/master/src/scripts/ImageMagickGUI.pl)
 
 ![Image Magick GUI](https://github.com/saiftynet/GUIDeFATE/blob/master/images/ImageMagickGUI.png)
 #### Gnuplot GUI
-[Code]( )
+[Code](https://github.com/saiftynet/GUIDeFATE/blob/master/src/scripts/GUIgnuplot.pl)
 
 ![GnuPLOT](https://github.com/saiftynet/GUIDeFATE/blob/master/images/GUIGnuplot.png)
 #### Timers
-[Code]( )
+[Code](https://github.com/saiftynet/GUIDeFATE/blob/master/src/scripts/bounce.pl)
 
 ![Timers](http://blogs.perl.org/users/saif/out-3.ogv.gif)
 #### Plants List
-[Code]( )
+[Code](https://github.com/saiftynet/GUIDeFATE/blob/master/src/scripts/plantslist.pl)
 
 ![Duct Tape](https://github.com/saiftynet/GUIDeFATE/blob/master/images/Qt_plantslist.png)
 #### SIMPLELogo
