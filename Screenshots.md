@@ -21,4 +21,4 @@
 ![SIMPLE Logo](http://blogs.perl.org/users/saif/random-flowers.png)
 #### Collision
 [Code]( )
-![Collision](images/out-2.gif)
+![Collision](blob/master/images/out-2.gif)
