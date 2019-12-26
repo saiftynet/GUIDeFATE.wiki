@@ -2,6 +2,8 @@
 The system is now on CPAN.  I would recommend that you try out the test environment (see below) first before committing to install.
 
 # Requirements
+## Fresh install of all back-ends on Ubuntu 18.04
+[This page](https://github.com/saiftynet/GUIDeFATE/wiki/Fresh_Install) is how I got everything to work after getting a new hardware setup on Ubuntu 18.04. Most of my previous attempts had included multiple failed attempts and rollbacks and with these it is difficult to know what worked and what didn't.  For other systems please try the following.
 
 ## Wx
 Using Wx requires installation of
