@@ -13,6 +13,21 @@ Using Wx requires installation of
 This is Jouke's Drop in replacement for Wx::Image (I couldn't get WxImage to work...some help would be useful).
 In my setup, this module fails with an error.  This appears to be because the path in the MakeFile.PL uses backslashes (as in Windows) rather than forward slashes. Linux users may download the [tarball](https://cpan.metacpan.org/authors/id/J/JO/JOUKE/Wx-Perl-Imagick-0.02.tar.gz) and extract the files and edit the MakeFile.PL to use forward-slashes rather than back-slashes.  Would be nice if this could be installed directly using cpanm on Linux.
 
+[John Ankarström](http://blogs.perl.org/mt/mt-cp.cgi?__mode=view&id=5267) has also found a [way to overcome difficulties](http://blogs.perl.org/users/john_ankarstrom/2021/05/wxperl.html) in 64-bit Windows machines on Strawberry Perl. Essentially 
+`cpan Wx` fails to install Alien::wxWidgets.  Thismay be because  a PATH issue, which he resolved using:-
+
+```
+C:\>set PATH=C:\Windows\system32;C:\Windows;C:\Perl\c\bin;C:\Perl\perl\site\bin;C:\Perl\perl\bin
+C:\>cpan
+cpan>install Alien::wxWidgets
+```
+
+Then before `cpan Wx` can succeed, in the build directory created by cpan for Wx, the file  *cpp/wxapi.h* has to be edited, and the following added:-
+
+```#undef calloc```
+
+Then `gmake test install` in the build directory should hopefully result in a successful install
+
 ## Tk 
 
 Using Tk requires installation of
