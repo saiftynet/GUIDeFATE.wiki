@@ -29,7 +29,7 @@ $frame->setLabel("The button was clicked!",$id);
 $frame->{stattext21}->SetForegroundColour( Wx::Colour->new(255, 0, 0) );  
 ```
 
-![hello world](https://github.com/saiftynet/GUIDeFATE/blob/master/images/helloworld.png)
+![hello world](https://github.com/saiftynet/dummyrepo/blob/main/GUIDeFATE/helloworld.png)
 * A blank line (or end of data) is where the line count stops.
 
 ## Converting the text into a GUI
