@@ -1,1 +1,2 @@
-![Concept](https://github.com/saiftynet/GUIDeFATE/blob/master/images/Concept.png)
+![Concept](file:///home/saif/Downloads/GUIDeFATE-master/images/Concept.png)
+
