@@ -32,7 +32,8 @@ Then `gmake test install` in the build directory should hopefully result in a su
 
 Using Tk requires installation of
 1. Tk and Tk::JPEG Perl Modules 
-`sudo cpanm Wx`
+`sudo cpanm Tk`
+`sudo cpanm Tk::JPEG`
 2. Image::Magick
 `sudo cpanm Image::Magick`
 3. MIME::Base64
