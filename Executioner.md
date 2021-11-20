@@ -2,7 +2,7 @@ This is a program that Executes other programs, a launcher in other words.  I us
 
 ## Screenshot
 
-![Screenshot](https://github.com/saiftynet/GUIDeFATE/blob/master/images/Executioner.png)
+![Screenshot](https://github.com/saiftynet/dummyrepo/blob/main/GUIDeFATE/Executioner.png)
 
 ## Code
 
