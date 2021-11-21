@@ -29,4 +29,4 @@
 #### Collision
 [Code]( )
 
-![Collision](/saiftynet/GUIDeFATE/blob/master/images/out-2.gif)
+![Collision](http://github.com/saiftynet/dummyrepo/blob/main/GUIDeFATE/out-2.gif)
