@@ -58,7 +58,7 @@ Using Gtk2 requires
 
 In my case also required
 ```
-sudo apt-get install gtk2.0
+sudo apt-get install gtk2.0 libcanberra-gtk-module
 sudo cpanm Gtk2
 ```
 I had already installed GTK 3.0 and many overlapping dependencies
