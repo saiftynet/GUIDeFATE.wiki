@@ -18,4 +18,38 @@ A panel can be drawn on the main window representation using the "+" character f
 +-------------------------+
 ```
 
-The the second character (and later more characters) on the top row determines the type of subpanel.  "I" stands for image, and "T" allows a multi-line Text Control to be constructed allowing a more expansive text entry, than the single line [Text Controls](https://github.com/saiftynet/GUIDeFATE/wiki/Buttons-Text-Controls) described before
+The the second character (and later more characters) on the top row determines the type of subpanel.  "I" stands for image, and "T" allows a multi-line Text Control to be constructed allowing a more expansive text entry, than the single line [Text Controls],(https://github.com/saiftynet/GUIDeFATE/wiki/Buttons-Text-Controls) described before.  This could look like:-
+
+```
++-------------------------+
+| T Subpanel Example      |
++-------------------------+
+|                         |
+|  +T----------------+    |
+|  | Initial text    |    |
+|  | content         |    |
+|  |                 |    |
+|  |                 |    |
+|  |                 |    |
+|  +-----------------+    |
+|                         |
++-------------------------+
+```
+
+A Check box list is a compound widget created at the request of Olivier Lahaye 
+
+```
++-------------------------+
+| T Subpanel Example      |
++-------------------------+
+|                         |
+|  +C----------------+    |
+|  | ListName        |    |
+|  |                  |    |
+|  |                 |    |
+|  |                 |    |
+|  |                 |    |
+|  +-----------------+    |
+|                         |
++-------------------------+
+```
